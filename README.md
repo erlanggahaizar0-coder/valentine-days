@@ -1,6 +1,6 @@
-# ❤️ Happy Valentine L
+# ❤️ Happy Birthday My Love
 
-A beautiful, interactive, and romantic web experience designed as a special Valentine's Day gift. This project features a multi-step interactive flow that leads to a stunning 3D Dome Gallery of memories.
+A beautiful, interactive, and romantic web experience designed as a special Birthday gift for you. This project features a multi-step interactive flow that leads to a stunning 3D Dome Gallery of memories.
 
 ## ✨ Features
 
